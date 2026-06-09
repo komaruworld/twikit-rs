@@ -1,0 +1,12 @@
+/target/
+/twikit/
+
+.env
+.env.*
+*.log
+*.tmp
+cookies.json
+*.cookies.json
+
+*.crate
+Cargo.toml.orig
